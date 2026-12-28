@@ -1,27 +1,48 @@
-<h1 align="center">Hi 👋, I'm Mohamed Magdy</h1>
-<h3 align="center">Mobile Application Developer</h3>
+<img src="assets/banner.png" alt="Mohamed Abdelfattah. Software for phones, devices and the web.">
 
-- 🔭 I’m currently working on [E-commerce App](https://github.com/amrs12145/E-commerce)
+I'm a software engineer in Alexandria, Egypt. I build Flutter apps, the backends behind them, and the Bluetooth and Wi-Fi links between apps and hardware. I work in Arabic and English.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/mohamedmagdy01" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mohamedmagdy01" height="30" width="40" /></a>
-<a href="https://fb.com/momagdy755" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="momagdy755" height="30" width="40" /></a>
-</p>
-</p>
+[mabdelfattah.dev](https://mabdelfattah.dev) · [LinkedIn](https://www.linkedin.com/in/mohamedmagdy01/)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> 
-  <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> 
-   <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a><a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> </p>
+## Apps and devices
 
+| | |
+| --- | --- |
+| [**volt-view**](https://github.com/momagdy75/volt-view) | Live battery monitor that survives split and corrupted Bluetooth packets |
+| [**ota-courier**](https://github.com/momagdy75/ota-courier) | Firmware updates that resume after every disconnect |
+| [**fieldnote**](https://github.com/momagdy75/fieldnote) | Inspections that work offline and merge without losing edits |
+| [**bayt-smart-home**](https://github.com/momagdy75/bayt-smart-home) | Smart home control in Arabic and English, with full right-to-left layout |
 
-<p align="center">
-&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=momagdy75&show_icons=true&theme=dark&title_color=6493e0&bg_color=1A1B27&text_color=8788b0&hide_border=false&locale=en&layout=compact" alt="momagdy75" />
-</p>
+## AI and automation
 
-<br/>
-<p align="center">
-&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=momagdy75&show_icons=true&theme=dark&title_color=6493e0&bg_color=1A1B27&text_color=7f80a6&hide_border=false&locale=en" alt="momagdy75" />
-</p>
+| | |
+| --- | --- |
+| [**tracewright**](https://github.com/momagdy75/tracewright) | Agent runtime with budgets, human approval and replayable runs |
+| [**daleel-search**](https://github.com/momagdy75/daleel-search) | Arabic and English answers from your documents, with citations |
+| [**flowline**](https://github.com/momagdy75/flowline) | YAML workflows with parallel steps, retries and resuming |
+| [**invoice-lens**](https://github.com/momagdy75/invoice-lens) | Reads invoices and flags what doesn't add up |
 
+## Web
+
+| | |
+| --- | --- |
+| [**pulseboard**](https://github.com/momagdy75/pulseboard) | Uptime monitor with incidents and a live status page |
+| [**slotwise**](https://github.com/momagdy75/slotwise) | Booking that can't double-book, even when clocks change |
+| [**quorum-live**](https://github.com/momagdy75/quorum-live) | Live polls for a room, updated as people vote |
+| [**splitfair**](https://github.com/momagdy75/splitfair) | Shared expenses that add up to the last piastre |
+
+These are open demos with simulated devices or sample data. Each one has tests, and its README says what it doesn't do.
+
+## Client and product work
+
+The code for these is private.
+
+- **[Bilal Companion](https://apps.apple.com/us/app/bilal-companion/id6739191123)**: sets up and controls the Bilal smart speaker over Bluetooth and Wi-Fi
+- **Kibi**: Flutter apps for monitoring and controlling industrial IoT devices
+- **Crescendo**: a medical app for a German musicians' health institution, on Supabase
+- **Mahrosah**: ordering and delivery for a restaurant in the UAE
+- **CertifyCrafter**: my own platform for making certificates and ID cards in bulk
+
+## Tools I use
+
+Flutter, Dart, TypeScript, React, Node.js, Python, Firebase, Supabase, SQLite, Bluetooth Low Energy, ESP32
