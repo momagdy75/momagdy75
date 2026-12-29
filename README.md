@@ -6,7 +6,7 @@ I'm a software engineer in Alexandria, Egypt. I build Flutter apps, the backends
 
 ## Apps and devices
 
-| | |
+| Project | What it does |
 | --- | --- |
 | [**volt-view**](https://github.com/momagdy75/volt-view) | Live battery monitor that survives split and corrupted Bluetooth packets |
 | [**ota-courier**](https://github.com/momagdy75/ota-courier) | Firmware updates that resume after every disconnect |
@@ -15,7 +15,7 @@ I'm a software engineer in Alexandria, Egypt. I build Flutter apps, the backends
 
 ## AI and automation
 
-| | |
+| Project | What it does |
 | --- | --- |
 | [**tracewright**](https://github.com/momagdy75/tracewright) | Agent runtime with budgets, human approval and replayable runs |
 | [**daleel-search**](https://github.com/momagdy75/daleel-search) | Arabic and English answers from your documents, with citations |
@@ -24,7 +24,7 @@ I'm a software engineer in Alexandria, Egypt. I build Flutter apps, the backends
 
 ## Web
 
-| | |
+| Project | What it does |
 | --- | --- |
 | [**pulseboard**](https://github.com/momagdy75/pulseboard) | Uptime monitor with incidents and a live status page |
 | [**slotwise**](https://github.com/momagdy75/slotwise) | Booking that can't double-book, even when clocks change |
