@@ -8,10 +8,10 @@ I'm a software engineer in Alexandria, Egypt. I build Flutter apps, the backends
 
 | Project | What it does |
 | --- | --- |
-| [**volt-view**](https://github.com/momagdy75/volt-view) | Live battery monitor that survives split and corrupted Bluetooth packets |
-| [**ota-courier**](https://github.com/momagdy75/ota-courier) | Firmware updates that resume after every disconnect |
-| [**fieldnote**](https://github.com/momagdy75/fieldnote) | Inspections that work offline and merge without losing edits |
-| [**bayt-smart-home**](https://github.com/momagdy75/bayt-smart-home) | Smart home control in Arabic and English, with full right-to-left layout |
+| [**volt-view**](https://github.com/momagdy75/volt-view) | Live battery monitor that survives split and corrupted Bluetooth packets. [Live demo](https://momagdy75.github.io/volt-view/) |
+| [**ota-courier**](https://github.com/momagdy75/ota-courier) | Firmware updates that resume after every disconnect. [Live demo](https://momagdy75.github.io/ota-courier/) |
+| [**fieldnote**](https://github.com/momagdy75/fieldnote) | Inspections that work offline and merge without losing edits. [Live demo](https://momagdy75.github.io/fieldnote/) |
+| [**bayt-smart-home**](https://github.com/momagdy75/bayt-smart-home) | Smart home control in Arabic and English, with full right-to-left layout. [Live demo](https://momagdy75.github.io/bayt-smart-home/) |
 
 ## AI and automation
 
